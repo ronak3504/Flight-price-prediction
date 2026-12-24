@@ -1,0 +1,25 @@
+{
+  "model": "hist_gradient_boosting",
+  "rows": 15310,
+  "near_duplicate_rows": 405,
+  "holdout_rows": 3057,
+  "cv_folds": 5,
+  "tree_scale": 1.0,
+  "cv_r2_grouped": 0.9258214368163855,
+  "cv_r2_random": 0.926637116536089,
+  "holdout": {
+    "r2": 0.926300337833667,
+    "rmse": 10566.423498283813,
+    "mae": 4164.481869733134
+  },
+  "holdout_by_class": {
+    "Business": {
+      "rows": 1245,
+      "mae": 8537.93729473784
+    },
+    "Economy": {
+      "rows": 1812,
+      "mae": 1159.5414701024165
+    }
+  }
+}

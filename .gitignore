@@ -1,0 +1,28 @@
+# Data: never committed
+data/*
+!data/README.md
+*.zip
+
+# Trained artifacts: regenerate with `python -m flight_price.train`
+models/*
+!models/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+
+# Local settings
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
